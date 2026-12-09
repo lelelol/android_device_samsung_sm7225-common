@@ -12,7 +12,8 @@ Notable lineage-24.0 changes (one commit each):
   device impls, gatekeeper SELinux, media.converter relinked against common-V2-ndk;
 - battery: no face HAL / cass restart loops, stock swap readahead, powerhint L3 nodes and GPU floor;
 - the lineage-22.2 LCD overlay tweaks (no AOD, no doze dream, GPU color transform);
-- Bluetooth: restored classic Bluetooth profile flags (`product.prop`), fixed A2DP audio policy routing (v7.0 Bluetooth HAL config, removed broken legacy includes), and set 120s AudioFlinger standby.
+- Bluetooth: restored classic Bluetooth profile flags (`product.prop`), fixed A2DP audio policy routing (v7.0 Bluetooth HAL config, removed broken legacy includes), and set 120s AudioFlinger standby;
+- RIL: patched `libsec-ril.so` (`uiccAppsEnablementChanged` OneUI-gate NOP) so SIM disable/re-enable toggles register cleanly.
 
 > **Vibe-coded**: written with heavy help from an AI coding assistant (Claude Code). Reviews welcome.
 
