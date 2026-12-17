@@ -273,9 +273,3 @@ service factory_ssc /vendor/bin/factory.ssc
     user system
     group system radio inet diag net_admin net_raw sdcard_rw sdcard_r media_rw
     disabled
-
-# FINGERPRINT FRAMEWORK : starts goodixfingerprintd
-service goodixd /vendor/bin/goodixfingerprintd
-    class late_start
-    user system
-    group media_rw system

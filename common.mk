@@ -47,7 +47,6 @@ PRODUCT_PACKAGES += \
     init.samsung.rc \
     init.ramplus.rc \
     init.target.rc \
-    ipa_fws.rc \
     ueventd.qcom.rc \
     wifi_qcom.rc \
     wifi_sm7225.rc \
@@ -321,7 +320,6 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.sip.voip.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.sip.voip.xml \
     frameworks/native/data/etc/android.software.verified_boot.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.verified_boot.xml \
     frameworks/native/data/etc/android.software.vulkan.deqp.level-2020-03-01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.vulkan.deqp.level.xml \
-    frameworks/native/data/etc/android.software.verified_boot.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.verified_boot.xml \
     frameworks/native/data/etc/handheld_core_hardware.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/handheld_core_hardware.xml \
     frameworks/native/data/etc/android.software.freeform_window_management.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.freeform_window_management.xml
 
@@ -354,8 +352,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     secril_config_svc \
     sehradiomanager
-
-PRODUCT_COPY_FILES +=
 
 # Sensors
 PRODUCT_PACKAGES += \
@@ -440,7 +436,6 @@ PRODUCT_COPY_FILES += \
 
 # WiFi Firmware Symlinks
 PRODUCT_PACKAGES += \
-    firmware_wlan_WCNSS_qcom_cfg.ini_symlink \
     firmware_wlan_WCNSS_qcom_cfg.ini_symlink
 
 # Wifi Display

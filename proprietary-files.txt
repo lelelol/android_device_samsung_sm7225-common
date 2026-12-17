@@ -19,7 +19,8 @@ vendor/bin/hvdcp_opti
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti
 vendor/bin/hw/android.hardware.gnss@2.1-service-qti
 vendor/bin/hw/android.hardware.neuralnetworks@1.3-service-qti
-vendor/bin/hw/android.hardware.wifi@1.0-service
+# Collides with source-built AIDL android.hardware.wifi-service (vendor.wifi_hal_legacy)
+# vendor/bin/hw/android.hardware.wifi@1.0-service
 vendor/bin/hw/macloader
 vendor/bin/hw/mfgloader
 vendor/bin/hw/rild
@@ -48,7 +49,8 @@ vendor/bin/hw/vendor.samsung.hardware.tlc.iccc@1.0-service
 vendor/bin/hw/vendor.samsung.hardware.tlc.kg@1.1-service
 vendor/bin/hw/vendor.samsung.hardware.tlc.ucm@2.0-service
 vendor/bin/hw/vendor.samsung.hardware.wifi@2.0-service
-vendor/bin/install-recovery.sh
+# Tries to applypatch missing /vendor/recovery-from-boot.p on every boot
+# vendor/bin/install-recovery.sh
 vendor/bin/ipacm-diag
 vendor/bin/irsc_util
 vendor/bin/ks
@@ -151,7 +153,8 @@ vendor/etc/init/android.hardware.gnss@2.1-service-qti.rc
 # OMX service built from source ships its own init script
 #vendor/etc/init/android.hardware.media.omx@1.0-service.rc
 vendor/etc/init/android.hardware.neuralnetworks@1.3-service-qti.rc
-vendor/etc/init/android.hardware.wifi@1.0-service.rc
+# Collides with source-built AIDL android.hardware.wifi-service.rc
+# vendor/etc/init/android.hardware.wifi@1.0-service.rc
 vendor/etc/init/argos.rc
 vendor/etc/init/btcoex_cont_config.rc
 vendor/etc/init/camera.unihal.rc
@@ -193,7 +196,8 @@ vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc
 vendor/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc
 vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc
 vendor/etc/init/vendor.qti.hardware.wifi.wifilearner@1.0-service.rc:vendor/etc/init/hw/vendor.qti.hardware.wifi.wifilearner@1.0-service.rc
-vendor/etc/init/vendor.qti.qspmhal@1.0-service.rc
+# Service binary not shipped and ro.vendor.qspm.enable=false
+# vendor/etc/init/vendor.qti.qspmhal@1.0-service.rc
 vendor/etc/init/vendor.qti.rmt_storage.rc
 vendor/etc/init/vendor.qti.tftp.rc
 vendor/etc/init/vendor.samsung.hardware.authfw@1.0-service.rc:vendor/etc/init/hw/vendor.samsung.hardware.authfw@1.0-service.rc
@@ -218,8 +222,10 @@ vendor/etc/init/vendor.samsung.hardware.tlc.kg@1.1-service.rc:vendor/etc/init/hw
 vendor/etc/init/vendor.samsung.hardware.tlc.ucm@2.0-service.rc:vendor/etc/init/hw/vendor.samsung.hardware.tlc.ucm@2.0-service.rc
 vendor/etc/init/vendor.samsung.hardware.wifi@2.0-service.rc:vendor/etc/init/hw/vendor.samsung.hardware.wifi@2.0-service.rc
 vendor/etc/init/vendor.sensors.sscrpcd.rc
-vendor/etc/init/vendor_flash_recovery.rc
-vendor/etc/init/wifi.rc
+# Tries to applypatch missing /vendor/recovery-from-boot.p on every boot
+# vendor/etc/init/vendor_flash_recovery.rc
+# Duplicate of wifi_sm7225.rc installed from common.mk
+# vendor/etc/init/wifi.rc
 vendor/etc/init/wifi_qcom.rc
 vendor/etc/izat.conf
 vendor/etc/lm/AdaptLaunchFeature.xml
